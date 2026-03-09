@@ -1,0 +1,33 @@
+.product-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-card div {
+    margin: 20px;
+    padding: 20px;
+}
+
+.buy-btn {
+    background-color: orangered;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 10px;
+}
+
+.buy-btn:hover{
+    background-color: orange;
+    font-size:14px;
+}
+
+.price{
+    font-size: 30px;
+}
+
+@media (max-width: 768px) {
+    .product-card{
+        display: flex;
+        flex-direction: column;
+    }
+}
